@@ -28,7 +28,7 @@ dependencies {
     implementation(project(":ciboneid-sdk-core"))
     
     // OR if using the binary distribution AAR:
-    // implementation(files("libs/ciboneid-sdk-core-1.0.4.aar"))
+    // implementation(files("libs/ciboneid-sdk-core-1.0.5.aar"))
 
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.1")
 }
@@ -47,12 +47,12 @@ Add the package dependency using:
 ```
 https://github.com/SeeSharp-Solutions-Sdn-Bhd/cib-oneid-sdk.git
 ```
-Select **Up to Next Major Version** starting at `1.0.4` and link `CIBOneIdSDK` to your app target.
+Select **Up to Next Major Version** starting at `1.0.5` and link `CIBOneIdSDK` to your app target.
 
 #### Option B: CocoaPods
 Add the pod dependency to your `Podfile`:
 ```ruby
-pod 'CIBOneIdSDK', :git => 'https://github.com/SeeSharp-Solutions-Sdn-Bhd/cib-oneid-sdk.git', :tag => '1.0.4'
+pod 'CIBOneIdSDK', :git => 'https://github.com/SeeSharp-Solutions-Sdn-Bhd/cib-oneid-sdk.git', :tag => '1.0.5'
 ```
 
 ---
@@ -497,6 +497,35 @@ when (loginResult) {
 
 ---
 
+#### 3. Password Reset (`resetPassword` / `forgotPassword`)
+
+Triggers a password reset email dispatched to the specified user account via `POST /api/client/auth/password/forgot` using client headers (`X-Client-Id`, `X-Client-Secret`, `X-App-Id`, `X-Tenant-Id`).
+
+```kotlin
+val resetResult = cibClient.resetPassword(email = "user@example.com")
+// or
+val forgotResult = cibClient.forgotPassword(email = "user@example.com")
+
+when (resetResult) {
+    is CIBResult.Success -> println("Success: ${resetResult.data.message}")
+    is CIBResult.Failure -> println("Error: ${resetResult.error.message}")
+}
+```
+
+### Example Response (`ForgotPasswordResponse` / `ResetPasswordResponse`)
+```json
+{
+  "status": "success",
+  "message": "If an account associated with this email exists, a password reset link has been dispatched."
+}
+```
+
+**Response Properties**:
+- `status`: `"success"`
+- `message`: Confirmation message indicating that a password reset link has been sent if the account exists.
+
+---
+
 ### C. Phone Number OTP
 
 #### 1. Request Registration OTP (`requestRegisterPhoneOtp`)
@@ -792,3 +821,145 @@ do {
 | `BAD_REQUEST` | 400 | Missing mandatory headers (`X-Tenant-Id`, `X-Client-Id`, etc.). |
 | `ACCOUNT_DELETED` | 403 | Account is scheduled for deletion; call `restoreAccount` to recover. |
 | `NETWORK_ERROR` | null | Client failed to establish connection with server. |
+
+---
+
+## 7. Adjust SDK Embedded Integration
+
+The Adjust SDK is bundled and exported directly within `ciboneid-sdk-core`. Host applications (**Android** and **iOS**) do **not** need to declare or install the Adjust package dependency separately. When `CIBOneIdClient` is initialized, Adjust is automatically initialized and ready for use.
+
+### Zero Host Dependency
+- **Host Apps Add Nothing Else**: No `com.adjust.sdk:adjust-android` in Gradle and no `pod 'Adjust'` in Podfile. The host application only depends on `CIBOneIdSDK`.
+- **Automatic Initialization**: If `adjust_app_token` is provided in `strings.xml` / `Info.plist` (or via `CIBAdjustConfig`), the SDK automatically configures and starts the Adjust engine upon `CIBOneIdClient()` creation.
+
+---
+
+### Host Configuration Setup
+
+#### Android (`res/values/strings.xml`)
+```xml
+<resources>
+    <!-- Adjust Configuration -->
+    <string name="adjust_app_token">{YOUR_ADJUST_APP_TOKEN}</string>
+    <string name="adjust_environment">sandbox</string> <!-- or production -->
+    <string name="adjust_first_session_delay_enabled">true</string>
+    
+    <!-- Optional: Automated CIB Auth Event Mapping -->
+    <string name="adjust_event_login">adj_login_token</string>
+    <string name="adjust_event_register">adj_register_token</string>
+    <string name="adjust_event_logout">adj_logout_token</string>
+</resources>
+```
+
+#### iOS (`Info.plist`)
+```xml
+<key>AdjustAppToken</key>
+<string>{YOUR_ADJUST_APP_TOKEN}</string>
+<key>AdjustEnvironment</key>
+<string>sandbox</string>
+<key>AdjustFirstSessionDelayEnabled</key>
+<string>true</string>
+
+<!-- Optional: Automated CIB Auth Event Mapping -->
+<key>AdjustEventLogin</key>
+<string>adj_login_token</string>
+<key>AdjustEventRegister</key>
+<string>adj_register_token</string>
+<key>AdjustEventLogout</key>
+<string>adj_logout_token</string>
+```
+
+---
+
+### 1. Enable & End First Session Delay
+
+When `adjust_first_session_delay_enabled` / `AdjustFirstSessionDelayEnabled` is `true` in host configuration (or `isFirstSessionDelayEnabled = true` in `CIBAdjustConfig`), the SDK enables First Session Delay automatically before starting Adjust.
+
+Once ATT consent, GDPR/COPPA parameters, or initial user setup is done, end the delay:
+
+#### Android (Kotlin)
+```kotlin
+// In your Activity or Application:
+cibClient.endFirstSessionDelay()
+```
+
+#### iOS (Swift)
+```swift
+// In your ViewController (e.g., inside ATTrackingManager completion):
+ATTrackingManager.requestTrackingAuthorization { status in
+    self.cibClient.endFirstSessionDelay()
+}
+```
+
+---
+
+### 2. Install & Uninstall App Tracking
+
+Adjust measures installs automatically and tracks uninstalls via device push notification tokens (FCM on Android, APNs on iOS).
+
+#### Android (Kotlin) - Inside your `FirebaseMessagingService`
+```kotlin
+class MyFirebaseMessagingService : FirebaseMessagingService() {
+    override fun onNewToken(token: String) {
+        super.onNewToken(token)
+        // Passes push token to Adjust for uninstall / install attribution
+        cibClient.setPushToken(token)
+    }
+}
+```
+
+#### iOS (Swift) - Inside `AppDelegate`
+```swift
+func application(
+    _ application: UIApplication,
+    didRegisterForRemoteNotificationsWithDeviceToken deviceToken: Data
+) {
+    let token = deviceToken.map { String(format: "%02.2hhx", $0) }.joined()
+    cibClient.setPushToken(token: token)
+}
+```
+
+---
+
+### 3. Send Event Information
+
+Track custom events, revenues, callback parameters, and partner parameters via `cibClient`:
+
+#### Android & iOS Usage
+```kotlin
+import com.cib.oneid.sdk.adjust.CIBAdjustEvent
+
+// Simple event dispatch
+cibClient.trackAdjustEvent("event_token_abc")
+
+// Event with revenue and custom callback/partner parameters
+val event = CIBAdjustEvent.Builder("event_token_abc")
+    .setRevenue(49.90, "MYR")
+    .setDeduplicationId("order_98765")
+    .addCallbackParameter("user_tier", "gold")
+    .addPartnerParameter("campaign_id", "promo_2026")
+    .build()
+
+cibClient.trackAdjustEvent(event)
+```
+
+#### Automated Auth Event Triggering
+When `adjust_event_login`, `adjust_event_register`, or `adjust_event_logout` are configured, `CIBOneIdClient` automatically fires the respective Adjust event upon successful authentication.
+Configure event tokens in `CIBAdjustConfig` or host config (`strings.xml` / `Info.plist`), and `cibClient` will automatically dispatch events on auth success:
+
+```kotlin
+val config = CIBOneIdConfig(
+    tenantId = "cib_tenant_id",
+    adjustConfig = CIBAdjustConfig(
+        appToken = "your_adjust_app_token",
+        loginEventToken = "adj_login_token",
+        registerEventToken = "adj_reg_token",
+        logoutEventToken = "adj_logout_token"
+    )
+)
+val cibClient = CIBOneIdClient(config = config)
+
+// Automatically triggers "adj_login_token" upon successful login
+cibClient.loginWithEmail("user@example.com", "Password123!")
+```
+
