@@ -9,7 +9,10 @@ Official binary distribution repository for the **CIB OneID Client SDK** support
 - **iOS XCFramework**: `CIBOneIdSDK.xcframework` (supports iOS Device arm64 and iOS Simulator arm64/x86_64).
 - **Swift Package Manager**: `Package.swift` ready for Xcode integration.
 - **CocoaPods Podspec**: `CIBOneIdSDK.podspec` for CocoaPods integration.
-- **Android AAR**: `android/ciboneid-sdk-core-1.0.5.aar` for Gradle integration.
+- **Android AAR**: `android/ciboneid-sdk-core-1.0.6.aar` for Gradle integration.
+- **Integration Documents**:
+  - [SDK Integration Guide](sdk_integration_guide.md)
+  - [Adjust SDK Integration Guide](adjust_integration_guide.md)
 
 ---
 
@@ -22,7 +25,7 @@ Official binary distribution repository for the **CIB OneID Client SDK** support
    ```
    https://github.com/SeeSharp-Solutions-Sdn-Bhd/cib-oneid-sdk.git
    ```
-3. Select **Up to Next Major Version** starting at `1.0.5` or select main branch.
+3. Select **Up to Next Major Version** starting at `1.0.6` or select main branch.
 4. Add `CIBOneIdSDK` to your application target.
 
 ### Option B: CocoaPods
@@ -30,7 +33,7 @@ Official binary distribution repository for the **CIB OneID Client SDK** support
 Add the following pod to your `Podfile`:
 
 ```ruby
-pod 'CIBOneIdSDK', :git => 'https://github.com/SeeSharp-Solutions-Sdn-Bhd/cib-oneid-sdk.git', :tag => '1.0.5'
+pod 'CIBOneIdSDK', :git => 'https://github.com/SeeSharp-Solutions-Sdn-Bhd/cib-oneid-sdk.git', :tag => '1.0.6'
 ```
 
 Then run:
@@ -76,23 +79,25 @@ Add your tenant credentials and social configuration to your host app's `Info.pl
 
 ### Import AAR in Gradle
 
-1. Copy `android/ciboneid-sdk-core-1.0.5.aar` into your app project's `libs/` directory (e.g. `app/libs/ciboneid-sdk-core-1.0.5.aar`).
+1. Copy `android/ciboneid-sdk-core-1.0.6.aar` into your app project's `libs/` directory (e.g. `app/libs/ciboneid-sdk-core-1.0.6.aar`).
 2. Update your `app/build.gradle.kts`:
 
 ```kotlin
 dependencies {
-    implementation(files("libs/ciboneid-sdk-core-1.0.5.aar"))
+    implementation(files("libs/ciboneid-sdk-core-1.0.6.aar"))
 
     // Required transitives for CIB OneID SDK Core
-    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.9.0")
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.7.3")
-    implementation("io.ktor:ktor-client-core:3.0.1")
-    implementation("io.ktor:ktor-client-okhttp:3.0.1")
-    implementation("io.ktor:ktor-client-content-negotiation:3.0.1")
-    implementation("io.ktor:ktor-serialization-kotlinx-json:3.0.1")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.10.1")
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.8.0")
+    implementation("io.ktor:ktor-client-core:3.0.3")
+    implementation("io.ktor:ktor-client-okhttp:3.0.3")
+    implementation("io.ktor:ktor-client-content-negotiation:3.0.3")
+    implementation("io.ktor:ktor-serialization-kotlinx-json:3.0.3")
     implementation("androidx.security:security-crypto:1.1.0-alpha06")
     implementation("com.google.android.gms:play-services-auth:21.2.0")
-    implementation("com.facebook.android:facebook-login:17.0.0")
+    implementation("com.facebook.android:facebook-login:19.0.1")
+    implementation("com.adjust.sdk:adjust-android:5.8.1")
+    implementation("com.android.installreferrer:installreferrer:2.2")
 }
 ```
 
@@ -111,7 +116,6 @@ Add your tenant credentials and social configuration to your app's `res/values/s
 
     <!-- Google Sign-In (OAuth Web / Server Client ID) -->
     <string name="google_server_client_id">your-google-server-client-id.apps.googleusercontent.com</string>
-    <!-- Note: default_web_client_id from google-services.json is also automatically detected! -->
 
     <!-- Facebook Sign-In -->
     <string name="facebook_app_id">your-facebook-app-id</string>

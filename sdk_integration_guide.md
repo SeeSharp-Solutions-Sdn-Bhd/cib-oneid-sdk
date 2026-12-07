@@ -28,7 +28,7 @@ dependencies {
     implementation(project(":ciboneid-sdk-core"))
     
     // OR if using the binary distribution AAR:
-    // implementation(files("libs/ciboneid-sdk-core-1.0.5.aar"))
+    // implementation(files("libs/ciboneid-sdk-core-1.0.6.aar"))
 
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.1")
 }
@@ -47,12 +47,12 @@ Add the package dependency using:
 ```
 https://github.com/SeeSharp-Solutions-Sdn-Bhd/cib-oneid-sdk.git
 ```
-Select **Up to Next Major Version** starting at `1.0.5` and link `CIBOneIdSDK` to your app target.
+Select **Up to Next Major Version** starting at `1.0.6` and link `CIBOneIdSDK` to your app target.
 
 #### Option B: CocoaPods
 Add the pod dependency to your `Podfile`:
 ```ruby
-pod 'CIBOneIdSDK', :git => 'https://github.com/SeeSharp-Solutions-Sdn-Bhd/cib-oneid-sdk.git', :tag => '1.0.5'
+pod 'CIBOneIdSDK', :git => 'https://github.com/SeeSharp-Solutions-Sdn-Bhd/cib-oneid-sdk.git', :tag => '1.0.6'
 ```
 
 ---

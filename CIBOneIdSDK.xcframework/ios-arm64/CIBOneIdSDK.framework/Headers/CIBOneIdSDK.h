@@ -6,7 +6,7 @@
 #import <Foundation/NSString.h>
 #import <Foundation/NSValue.h>
 
-@class CIBOISDKAppleCredentials, CIBOISDKAppleCredentialsCompanion, CIBOISDKAppleIDAuthorizationScopes, CIBOISDKAppleLoginRequest, CIBOISDKAppleLoginRequestCompanion, CIBOISDKAppleLoginRequestSerializer, CIBOISDKAuthTokens, CIBOISDKAuthTokensCompanion, CIBOISDKCIBAdjustBridge, CIBOISDKCIBAdjustConfig, CIBOISDKCIBAdjustConfigCompanion, CIBOISDKCIBAdjustEvent, CIBOISDKCIBAdjustEventBuilder, CIBOISDKCIBAdjustEventCompanion, CIBOISDKCIBError, CIBOISDKCIBErrorCompanion, CIBOISDKCIBHttpClient, CIBOISDKCIBOneIdClientCompanion, CIBOISDKCIBOneIdConfig, CIBOISDKCIBResult<__covariant T>, CIBOISDKCIBResultFailure, CIBOISDKCIBResultSuccess<__covariant T>, CIBOISDKCibMallLoginRequest, CIBOISDKCibMallLoginRequestCompanion, CIBOISDKDeleteAccountResponse, CIBOISDKDeleteAccountResponseCompanion, CIBOISDKFacebookLoginRequest, CIBOISDKFacebookLoginRequestCompanion, CIBOISDKFacebookLoginRequestSerializer, CIBOISDKForgotPasswordRequest, CIBOISDKForgotPasswordRequestCompanion, CIBOISDKForgotPasswordResponse, CIBOISDKForgotPasswordResponseCompanion, CIBOISDKGoogleCredentials, CIBOISDKGoogleCredentialsCompanion, CIBOISDKGoogleLoginRequest, CIBOISDKGoogleLoginRequestCompanion, CIBOISDKGoogleLoginRequestSerializer, CIBOISDKJwtUtils, CIBOISDKKotlinAbstractCoroutineContextElement, CIBOISDKKotlinAbstractCoroutineContextKey<B, E>, CIBOISDKKotlinArray<T>, CIBOISDKKotlinByteArray, CIBOISDKKotlinByteIterator, CIBOISDKKotlinCancellationException, CIBOISDKKotlinEnum<E>, CIBOISDKKotlinEnumCompanion, CIBOISDKKotlinException, CIBOISDKKotlinIllegalStateException, CIBOISDKKotlinKTypeProjection, CIBOISDKKotlinKTypeProjectionCompanion, CIBOISDKKotlinKVariance, CIBOISDKKotlinNothing, CIBOISDKKotlinRuntimeException, CIBOISDKKotlinThrowable, CIBOISDKKotlinUnit, CIBOISDKKotlinx_coroutines_coreCoroutineDispatcher, CIBOISDKKotlinx_coroutines_coreCoroutineDispatcherKey, CIBOISDKKotlinx_io_coreBuffer, CIBOISDKKotlinx_serialization_coreSerialKind, CIBOISDKKotlinx_serialization_coreSerializersModule, CIBOISDKKotlinx_serialization_jsonClassDiscriminatorMode, CIBOISDKKotlinx_serialization_jsonJson, CIBOISDKKotlinx_serialization_jsonJsonConfiguration, CIBOISDKKotlinx_serialization_jsonJsonDefault, CIBOISDKKotlinx_serialization_jsonJsonElement, CIBOISDKKotlinx_serialization_jsonJsonElementCompanion, CIBOISDKKtor_client_coreHttpClient, CIBOISDKKtor_client_coreHttpClientCall, CIBOISDKKtor_client_coreHttpClientCallCompanion, CIBOISDKKtor_client_coreHttpClientConfig<T>, CIBOISDKKtor_client_coreHttpClientEngineConfig, CIBOISDKKtor_client_coreHttpReceivePipeline, CIBOISDKKtor_client_coreHttpReceivePipelinePhases, CIBOISDKKtor_client_coreHttpRequestBuilder, CIBOISDKKtor_client_coreHttpRequestBuilderCompanion, CIBOISDKKtor_client_coreHttpRequestData, CIBOISDKKtor_client_coreHttpRequestPipeline, CIBOISDKKtor_client_coreHttpRequestPipelinePhases, CIBOISDKKtor_client_coreHttpResponse, CIBOISDKKtor_client_coreHttpResponseContainer, CIBOISDKKtor_client_coreHttpResponseData, CIBOISDKKtor_client_coreHttpResponsePipeline, CIBOISDKKtor_client_coreHttpResponsePipelinePhases, CIBOISDKKtor_client_coreHttpSendPipeline, CIBOISDKKtor_client_coreHttpSendPipelinePhases, CIBOISDKKtor_client_coreProxyConfig, CIBOISDKKtor_eventsEventDefinition<T>, CIBOISDKKtor_eventsEvents, CIBOISDKKtor_httpContentType, CIBOISDKKtor_httpContentTypeCompanion, CIBOISDKKtor_httpHeaderValueParam, CIBOISDKKtor_httpHeaderValueWithParameters, CIBOISDKKtor_httpHeaderValueWithParametersCompanion, CIBOISDKKtor_httpHeadersBuilder, CIBOISDKKtor_httpHttpMethod, CIBOISDKKtor_httpHttpMethodCompanion, CIBOISDKKtor_httpHttpProtocolVersion, CIBOISDKKtor_httpHttpProtocolVersionCompanion, CIBOISDKKtor_httpHttpStatusCode, CIBOISDKKtor_httpHttpStatusCodeCompanion, CIBOISDKKtor_httpOutgoingContent, CIBOISDKKtor_httpURLBuilder, CIBOISDKKtor_httpURLBuilderCompanion, CIBOISDKKtor_httpURLProtocol, CIBOISDKKtor_httpURLProtocolCompanion, CIBOISDKKtor_httpUrl, CIBOISDKKtor_httpUrlCompanion, CIBOISDKKtor_utilsAttributeKey<T>, CIBOISDKKtor_utilsGMTDate, CIBOISDKKtor_utilsGMTDateCompanion, CIBOISDKKtor_utilsMonth, CIBOISDKKtor_utilsMonthCompanion, CIBOISDKKtor_utilsPipeline<TSubject, TContext>, CIBOISDKKtor_utilsPipelinePhase, CIBOISDKKtor_utilsStringValuesBuilderImpl, CIBOISDKKtor_utilsTypeInfo, CIBOISDKKtor_utilsWeekDay, CIBOISDKKtor_utilsWeekDayCompanion, CIBOISDKLocalLoginRequest, CIBOISDKLocalLoginRequestCompanion, CIBOISDKLoginEmailRequest, CIBOISDKLoginEmailRequestCompanion, CIBOISDKLoginEmailResponse, CIBOISDKLoginEmailResponseCompanion, CIBOISDKLoginEmailUserDto, CIBOISDKLoginEmailUserDtoCompanion, CIBOISDKLoginPhoneOtpRequest, CIBOISDKLoginPhoneOtpRequestCompanion, CIBOISDKLoginPhoneOtpResponse, CIBOISDKLoginPhoneOtpResponseCompanion, CIBOISDKLogoutResponse, CIBOISDKLogoutResponseCompanion, CIBOISDKNativeSocialAuthBridge, CIBOISDKPlatformTokenStoreCompanion, CIBOISDKRefreshTokenClientRequest, CIBOISDKRefreshTokenClientRequestCompanion, CIBOISDKRefreshTokenResponse, CIBOISDKRefreshTokenResponseCompanion, CIBOISDKRefreshTokenUserDto, CIBOISDKRefreshTokenUserDtoCompanion, CIBOISDKRegisterEmailRequest, CIBOISDKRegisterEmailRequestCompanion, CIBOISDKRegisterEmailResponse, CIBOISDKRegisterEmailResponseCompanion, CIBOISDKRegisterPhoneOtpRequest, CIBOISDKRegisterPhoneOtpRequestCompanion, CIBOISDKRegisterPhoneOtpResponse, CIBOISDKRegisterPhoneOtpResponseCompanion, CIBOISDKRegisterTenantUserRequest, CIBOISDKRegisterTenantUserRequestCompanion, CIBOISDKRequestPhoneLoginOtpDto, CIBOISDKRequestPhoneLoginOtpDtoCompanion, CIBOISDKRequestPhoneOtpDto, CIBOISDKRequestPhoneOtpDtoCompanion, CIBOISDKRestoreAccountRequest, CIBOISDKRestoreAccountRequestCompanion, CIBOISDKRestoreAccountResponse, CIBOISDKRestoreAccountResponseCompanion, CIBOISDKRestoreAccountUserDto, CIBOISDKRestoreAccountUserDtoCompanion, CIBOISDKSdkAppleProvider, CIBOISDKSdkAppleProviderCompanion, CIBOISDKSdkConfigCache, CIBOISDKSdkConfigResponse, CIBOISDKSdkConfigResponseCompanion, CIBOISDKSdkFacebookProvider, CIBOISDKSdkFacebookProviderCompanion, CIBOISDKSdkGoogleProvider, CIBOISDKSdkGoogleProviderCompanion, CIBOISDKSdkProviders, CIBOISDKSdkProvidersCompanion, CIBOISDKSocialAuthLauncher, CIBOISDKSocialLoginExchangeRequest, CIBOISDKSocialLoginExchangeRequestCompanion, CIBOISDKSocialLoginExchangeRequestSerializer, CIBOISDKSocialLoginExchangeResponse, CIBOISDKSocialLoginExchangeResponseCompanion, CIBOISDKSocialLoginUserDto, CIBOISDKSocialLoginUserDtoCompanion, CIBOISDKTenantUserDto, CIBOISDKTenantUserDtoCompanion, CIBOISDKTokenCoordinator, CIBOISDKUnifiedAuthRequest, CIBOISDKUnifiedAuthRequestCompanion, CIBOISDKUpdateTenantUserProfileRequest, CIBOISDKUpdateTenantUserProfileRequestCompanion, CIBOISDKVerifyLoginPhoneOtpRequest, CIBOISDKVerifyLoginPhoneOtpRequestCompanion, CIBOISDKVerifyLoginPhoneOtpResponse, CIBOISDKVerifyLoginPhoneOtpResponseCompanion, CIBOISDKVerifyLoginPhoneUserDto, CIBOISDKVerifyLoginPhoneUserDtoCompanion, CIBOISDKVerifyPhoneLoginOtpDto, CIBOISDKVerifyPhoneLoginOtpDtoCompanion, CIBOISDKVerifyPhoneOtpDto, CIBOISDKVerifyPhoneOtpDtoCompanion, CIBOISDKVerifyRegisterPhoneOtpRequest, CIBOISDKVerifyRegisterPhoneOtpRequestCompanion, CIBOISDKVerifyRegisterPhoneOtpResponse, CIBOISDKVerifyRegisterPhoneOtpResponseCompanion, CIBOISDKVerifyRegisterPhoneUserDto, CIBOISDKVerifyRegisterPhoneUserDtoCompanion, NSURL, UIApplication, UIViewController;
+@class CIBOISDKAdjustAttribution, CIBOISDKAdjustConfig, CIBOISDKAdjustEnvironment, CIBOISDKAdjustEvent, CIBOISDKAdjustLogLevel, CIBOISDKAdjustTracker, CIBOISDKAppleCredentials, CIBOISDKAppleCredentialsCompanion, CIBOISDKAppleIDAuthorizationScopes, CIBOISDKAppleLoginRequest, CIBOISDKAppleLoginRequestCompanion, CIBOISDKAppleLoginRequestSerializer, CIBOISDKAuthTokens, CIBOISDKAuthTokensCompanion, CIBOISDKCIBAdjustBridge, CIBOISDKCIBAdjustConfig, CIBOISDKCIBAdjustConfigCompanion, CIBOISDKCIBAdjustEvent, CIBOISDKCIBAdjustEventBuilder, CIBOISDKCIBAdjustEventCompanion, CIBOISDKCIBError, CIBOISDKCIBErrorCompanion, CIBOISDKCIBHttpClient, CIBOISDKCIBOneIdClientCompanion, CIBOISDKCIBOneIdConfig, CIBOISDKCIBResult<__covariant T>, CIBOISDKCIBResultFailure, CIBOISDKCIBResultSuccess<__covariant T>, CIBOISDKCibMallLoginRequest, CIBOISDKCibMallLoginRequestCompanion, CIBOISDKDeleteAccountResponse, CIBOISDKDeleteAccountResponseCompanion, CIBOISDKFacebookLoginRequest, CIBOISDKFacebookLoginRequestCompanion, CIBOISDKFacebookLoginRequestSerializer, CIBOISDKForgotPasswordRequest, CIBOISDKForgotPasswordRequestCompanion, CIBOISDKForgotPasswordResponse, CIBOISDKForgotPasswordResponseCompanion, CIBOISDKGoogleCredentials, CIBOISDKGoogleCredentialsCompanion, CIBOISDKGoogleLoginRequest, CIBOISDKGoogleLoginRequestCompanion, CIBOISDKGoogleLoginRequestSerializer, CIBOISDKJwtUtils, CIBOISDKKotlinAbstractCoroutineContextElement, CIBOISDKKotlinAbstractCoroutineContextKey<B, E>, CIBOISDKKotlinArray<T>, CIBOISDKKotlinByteArray, CIBOISDKKotlinByteIterator, CIBOISDKKotlinCancellationException, CIBOISDKKotlinEnum<E>, CIBOISDKKotlinEnumCompanion, CIBOISDKKotlinException, CIBOISDKKotlinIllegalStateException, CIBOISDKKotlinKTypeProjection, CIBOISDKKotlinKTypeProjectionCompanion, CIBOISDKKotlinKVariance, CIBOISDKKotlinNothing, CIBOISDKKotlinRuntimeException, CIBOISDKKotlinThrowable, CIBOISDKKotlinUnit, CIBOISDKKotlinx_coroutines_coreCoroutineDispatcher, CIBOISDKKotlinx_coroutines_coreCoroutineDispatcherKey, CIBOISDKKotlinx_io_coreBuffer, CIBOISDKKotlinx_serialization_coreSerialKind, CIBOISDKKotlinx_serialization_coreSerializersModule, CIBOISDKKotlinx_serialization_jsonClassDiscriminatorMode, CIBOISDKKotlinx_serialization_jsonJson, CIBOISDKKotlinx_serialization_jsonJsonConfiguration, CIBOISDKKotlinx_serialization_jsonJsonDefault, CIBOISDKKotlinx_serialization_jsonJsonElement, CIBOISDKKotlinx_serialization_jsonJsonElementCompanion, CIBOISDKKtor_client_coreHttpClient, CIBOISDKKtor_client_coreHttpClientCall, CIBOISDKKtor_client_coreHttpClientCallCompanion, CIBOISDKKtor_client_coreHttpClientConfig<T>, CIBOISDKKtor_client_coreHttpClientEngineConfig, CIBOISDKKtor_client_coreHttpReceivePipeline, CIBOISDKKtor_client_coreHttpReceivePipelinePhases, CIBOISDKKtor_client_coreHttpRequestBuilder, CIBOISDKKtor_client_coreHttpRequestBuilderCompanion, CIBOISDKKtor_client_coreHttpRequestData, CIBOISDKKtor_client_coreHttpRequestPipeline, CIBOISDKKtor_client_coreHttpRequestPipelinePhases, CIBOISDKKtor_client_coreHttpResponse, CIBOISDKKtor_client_coreHttpResponseContainer, CIBOISDKKtor_client_coreHttpResponseData, CIBOISDKKtor_client_coreHttpResponsePipeline, CIBOISDKKtor_client_coreHttpResponsePipelinePhases, CIBOISDKKtor_client_coreHttpSendPipeline, CIBOISDKKtor_client_coreHttpSendPipelinePhases, CIBOISDKKtor_client_coreProxyConfig, CIBOISDKKtor_eventsEventDefinition<T>, CIBOISDKKtor_eventsEvents, CIBOISDKKtor_httpContentType, CIBOISDKKtor_httpContentTypeCompanion, CIBOISDKKtor_httpHeaderValueParam, CIBOISDKKtor_httpHeaderValueWithParameters, CIBOISDKKtor_httpHeaderValueWithParametersCompanion, CIBOISDKKtor_httpHeadersBuilder, CIBOISDKKtor_httpHttpMethod, CIBOISDKKtor_httpHttpMethodCompanion, CIBOISDKKtor_httpHttpProtocolVersion, CIBOISDKKtor_httpHttpProtocolVersionCompanion, CIBOISDKKtor_httpHttpStatusCode, CIBOISDKKtor_httpHttpStatusCodeCompanion, CIBOISDKKtor_httpOutgoingContent, CIBOISDKKtor_httpURLBuilder, CIBOISDKKtor_httpURLBuilderCompanion, CIBOISDKKtor_httpURLProtocol, CIBOISDKKtor_httpURLProtocolCompanion, CIBOISDKKtor_httpUrl, CIBOISDKKtor_httpUrlCompanion, CIBOISDKKtor_utilsAttributeKey<T>, CIBOISDKKtor_utilsGMTDate, CIBOISDKKtor_utilsGMTDateCompanion, CIBOISDKKtor_utilsMonth, CIBOISDKKtor_utilsMonthCompanion, CIBOISDKKtor_utilsPipeline<TSubject, TContext>, CIBOISDKKtor_utilsPipelinePhase, CIBOISDKKtor_utilsStringValuesBuilderImpl, CIBOISDKKtor_utilsTypeInfo, CIBOISDKKtor_utilsWeekDay, CIBOISDKKtor_utilsWeekDayCompanion, CIBOISDKLocalLoginRequest, CIBOISDKLocalLoginRequestCompanion, CIBOISDKLoginEmailRequest, CIBOISDKLoginEmailRequestCompanion, CIBOISDKLoginEmailResponse, CIBOISDKLoginEmailResponseCompanion, CIBOISDKLoginEmailUserDto, CIBOISDKLoginEmailUserDtoCompanion, CIBOISDKLoginPhoneOtpRequest, CIBOISDKLoginPhoneOtpRequestCompanion, CIBOISDKLoginPhoneOtpResponse, CIBOISDKLoginPhoneOtpResponseCompanion, CIBOISDKLogoutResponse, CIBOISDKLogoutResponseCompanion, CIBOISDKNativeSocialAuthBridge, CIBOISDKPlatformTokenStoreCompanion, CIBOISDKRefreshTokenClientRequest, CIBOISDKRefreshTokenClientRequestCompanion, CIBOISDKRefreshTokenResponse, CIBOISDKRefreshTokenResponseCompanion, CIBOISDKRefreshTokenUserDto, CIBOISDKRefreshTokenUserDtoCompanion, CIBOISDKRegisterEmailRequest, CIBOISDKRegisterEmailRequestCompanion, CIBOISDKRegisterEmailResponse, CIBOISDKRegisterEmailResponseCompanion, CIBOISDKRegisterPhoneOtpRequest, CIBOISDKRegisterPhoneOtpRequestCompanion, CIBOISDKRegisterPhoneOtpResponse, CIBOISDKRegisterPhoneOtpResponseCompanion, CIBOISDKRegisterTenantUserRequest, CIBOISDKRegisterTenantUserRequestCompanion, CIBOISDKRequestPhoneLoginOtpDto, CIBOISDKRequestPhoneLoginOtpDtoCompanion, CIBOISDKRequestPhoneOtpDto, CIBOISDKRequestPhoneOtpDtoCompanion, CIBOISDKRestoreAccountRequest, CIBOISDKRestoreAccountRequestCompanion, CIBOISDKRestoreAccountResponse, CIBOISDKRestoreAccountResponseCompanion, CIBOISDKRestoreAccountUserDto, CIBOISDKRestoreAccountUserDtoCompanion, CIBOISDKSdkAppleProvider, CIBOISDKSdkAppleProviderCompanion, CIBOISDKSdkConfigCache, CIBOISDKSdkConfigResponse, CIBOISDKSdkConfigResponseCompanion, CIBOISDKSdkFacebookProvider, CIBOISDKSdkFacebookProviderCompanion, CIBOISDKSdkGoogleProvider, CIBOISDKSdkGoogleProviderCompanion, CIBOISDKSdkProviders, CIBOISDKSdkProvidersCompanion, CIBOISDKSocialAuthLauncher, CIBOISDKSocialLoginExchangeRequest, CIBOISDKSocialLoginExchangeRequestCompanion, CIBOISDKSocialLoginExchangeRequestSerializer, CIBOISDKSocialLoginExchangeResponse, CIBOISDKSocialLoginExchangeResponseCompanion, CIBOISDKSocialLoginUserDto, CIBOISDKSocialLoginUserDtoCompanion, CIBOISDKTenantUserDto, CIBOISDKTenantUserDtoCompanion, CIBOISDKTokenCoordinator, CIBOISDKUnifiedAuthRequest, CIBOISDKUnifiedAuthRequestCompanion, CIBOISDKUpdateTenantUserProfileRequest, CIBOISDKUpdateTenantUserProfileRequestCompanion, CIBOISDKVerifyLoginPhoneOtpRequest, CIBOISDKVerifyLoginPhoneOtpRequestCompanion, CIBOISDKVerifyLoginPhoneOtpResponse, CIBOISDKVerifyLoginPhoneOtpResponseCompanion, CIBOISDKVerifyLoginPhoneUserDto, CIBOISDKVerifyLoginPhoneUserDtoCompanion, CIBOISDKVerifyPhoneLoginOtpDto, CIBOISDKVerifyPhoneLoginOtpDtoCompanion, CIBOISDKVerifyPhoneOtpDto, CIBOISDKVerifyPhoneOtpDtoCompanion, CIBOISDKVerifyRegisterPhoneOtpRequest, CIBOISDKVerifyRegisterPhoneOtpRequestCompanion, CIBOISDKVerifyRegisterPhoneOtpResponse, CIBOISDKVerifyRegisterPhoneOtpResponseCompanion, CIBOISDKVerifyRegisterPhoneUserDto, CIBOISDKVerifyRegisterPhoneUserDtoCompanion, NSURL, UIApplication, UIViewController;
 
 @protocol CIBOISDKCIBAdjustTracker, CIBOISDKKotlinAnnotation, CIBOISDKKotlinAutoCloseable, CIBOISDKKotlinComparable, CIBOISDKKotlinContinuation, CIBOISDKKotlinContinuationInterceptor, CIBOISDKKotlinCoroutineContext, CIBOISDKKotlinCoroutineContextElement, CIBOISDKKotlinCoroutineContextKey, CIBOISDKKotlinFunction, CIBOISDKKotlinIterator, CIBOISDKKotlinKAnnotatedElement, CIBOISDKKotlinKClass, CIBOISDKKotlinKClassifier, CIBOISDKKotlinKDeclarationContainer, CIBOISDKKotlinKType, CIBOISDKKotlinMapEntry, CIBOISDKKotlinSequence, CIBOISDKKotlinSuspendFunction2, CIBOISDKKotlinx_coroutines_coreChildHandle, CIBOISDKKotlinx_coroutines_coreChildJob, CIBOISDKKotlinx_coroutines_coreCoroutineScope, CIBOISDKKotlinx_coroutines_coreDisposableHandle, CIBOISDKKotlinx_coroutines_coreJob, CIBOISDKKotlinx_coroutines_coreParentJob, CIBOISDKKotlinx_coroutines_coreRunnable, CIBOISDKKotlinx_coroutines_coreSelectClause, CIBOISDKKotlinx_coroutines_coreSelectClause0, CIBOISDKKotlinx_coroutines_coreSelectInstance, CIBOISDKKotlinx_io_coreRawSink, CIBOISDKKotlinx_io_coreRawSource, CIBOISDKKotlinx_io_coreSink, CIBOISDKKotlinx_io_coreSource, CIBOISDKKotlinx_serialization_coreCompositeDecoder, CIBOISDKKotlinx_serialization_coreCompositeEncoder, CIBOISDKKotlinx_serialization_coreDecoder, CIBOISDKKotlinx_serialization_coreDeserializationStrategy, CIBOISDKKotlinx_serialization_coreEncoder, CIBOISDKKotlinx_serialization_coreKSerializer, CIBOISDKKotlinx_serialization_coreSerialDescriptor, CIBOISDKKotlinx_serialization_coreSerialFormat, CIBOISDKKotlinx_serialization_coreSerializationStrategy, CIBOISDKKotlinx_serialization_coreSerializersModuleCollector, CIBOISDKKotlinx_serialization_coreStringFormat, CIBOISDKKotlinx_serialization_jsonJsonNamingStrategy, CIBOISDKKtor_client_coreHttpClientEngine, CIBOISDKKtor_client_coreHttpClientEngineCapability, CIBOISDKKtor_client_coreHttpClientPlugin, CIBOISDKKtor_client_coreHttpRequest, CIBOISDKKtor_httpHeaders, CIBOISDKKtor_httpHttpMessage, CIBOISDKKtor_httpHttpMessageBuilder, CIBOISDKKtor_httpParameters, CIBOISDKKtor_httpParametersBuilder, CIBOISDKKtor_ioByteReadChannel, CIBOISDKKtor_ioCloseable, CIBOISDKKtor_utilsAttributes, CIBOISDKKtor_utilsStringValues, CIBOISDKKtor_utilsStringValuesBuilder, CIBOISDKTokenStore;
 
@@ -392,8 +392,6 @@ __attribute__((swift_name("CIBOneIdClient")))
 - (BOOL)trackAdjustEventEvent:(CIBOISDKCIBAdjustEvent *)event __attribute__((swift_name("trackAdjustEvent(event:)")));
 - (BOOL)trackAdjustEventEventToken:(NSString *)eventToken parameters:(NSDictionary<NSString *, NSString *> * _Nullable)parameters revenue:(CIBOISDKDouble * _Nullable)revenue currency:(NSString * _Nullable)currency __attribute__((swift_name("trackAdjustEvent(eventToken:parameters:revenue:currency:)")));
 - (BOOL)trackInstallationPushToken:(NSString * _Nullable)pushToken __attribute__((swift_name("trackInstallation(pushToken:)")));
-- (BOOL)trackSubsessionEnd __attribute__((swift_name("trackSubsessionEnd()")));
-- (BOOL)trackSubsessionStart __attribute__((swift_name("trackSubsessionStart()")));
 
 /**
  * @note This method converts instances of CancellationException to errors.
@@ -468,6 +466,132 @@ __attribute__((swift_name("CIBOneIdClient.Companion")))
 @end
 
 __attribute__((objc_subclassing_restricted))
+__attribute__((swift_name("AdjustAttribution")))
+@interface CIBOISDKAdjustAttribution : CIBOISDKBase
+- (instancetype)initWithTrackerToken:(NSString * _Nullable)trackerToken trackerName:(NSString * _Nullable)trackerName network:(NSString * _Nullable)network campaign:(NSString * _Nullable)campaign adgroup:(NSString * _Nullable)adgroup creative:(NSString * _Nullable)creative clickLabel:(NSString * _Nullable)clickLabel costType:(NSString * _Nullable)costType costAmount:(CIBOISDKDouble * _Nullable)costAmount costCurrency:(NSString * _Nullable)costCurrency __attribute__((swift_name("init(trackerToken:trackerName:network:campaign:adgroup:creative:clickLabel:costType:costAmount:costCurrency:)"))) __attribute__((objc_designated_initializer));
+- (CIBOISDKAdjustAttribution *)doCopyTrackerToken:(NSString * _Nullable)trackerToken trackerName:(NSString * _Nullable)trackerName network:(NSString * _Nullable)network campaign:(NSString * _Nullable)campaign adgroup:(NSString * _Nullable)adgroup creative:(NSString * _Nullable)creative clickLabel:(NSString * _Nullable)clickLabel costType:(NSString * _Nullable)costType costAmount:(CIBOISDKDouble * _Nullable)costAmount costCurrency:(NSString * _Nullable)costCurrency __attribute__((swift_name("doCopy(trackerToken:trackerName:network:campaign:adgroup:creative:clickLabel:costType:costAmount:costCurrency:)")));
+- (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
+- (NSUInteger)hash __attribute__((swift_name("hash()")));
+- (NSString *)description __attribute__((swift_name("description()")));
+@property (readonly) NSString * _Nullable adgroup __attribute__((swift_name("adgroup")));
+@property (readonly) NSString * _Nullable campaign __attribute__((swift_name("campaign")));
+@property (readonly) NSString * _Nullable clickLabel __attribute__((swift_name("clickLabel")));
+@property (readonly) CIBOISDKDouble * _Nullable costAmount __attribute__((swift_name("costAmount")));
+@property (readonly) NSString * _Nullable costCurrency __attribute__((swift_name("costCurrency")));
+@property (readonly) NSString * _Nullable costType __attribute__((swift_name("costType")));
+@property (readonly) NSString * _Nullable creative __attribute__((swift_name("creative")));
+@property (readonly) NSString * _Nullable network __attribute__((swift_name("network")));
+@property (readonly) NSString * _Nullable trackerName __attribute__((swift_name("trackerName")));
+@property (readonly) NSString * _Nullable trackerToken __attribute__((swift_name("trackerToken")));
+@end
+
+__attribute__((objc_subclassing_restricted))
+__attribute__((swift_name("AdjustConfig")))
+@interface CIBOISDKAdjustConfig : CIBOISDKBase
+- (instancetype)initWithAppToken:(NSString *)appToken environment:(CIBOISDKAdjustEnvironment *)environment logLevel:(CIBOISDKAdjustLogLevel * _Nullable)logLevel defaultTracker:(NSString * _Nullable)defaultTracker externalDeviceId:(NSString * _Nullable)externalDeviceId isDeferredDeeplinkOpeningEnabled:(CIBOISDKBoolean * _Nullable)isDeferredDeeplinkOpeningEnabled onAttributionChanged:(void (^ _Nullable)(CIBOISDKAdjustAttribution *))onAttributionChanged __attribute__((swift_name("init(appToken:environment:logLevel:defaultTracker:externalDeviceId:isDeferredDeeplinkOpeningEnabled:onAttributionChanged:)"))) __attribute__((objc_designated_initializer));
+- (CIBOISDKAdjustConfig *)doCopyAppToken:(NSString *)appToken environment:(CIBOISDKAdjustEnvironment *)environment logLevel:(CIBOISDKAdjustLogLevel * _Nullable)logLevel defaultTracker:(NSString * _Nullable)defaultTracker externalDeviceId:(NSString * _Nullable)externalDeviceId isDeferredDeeplinkOpeningEnabled:(CIBOISDKBoolean * _Nullable)isDeferredDeeplinkOpeningEnabled onAttributionChanged:(void (^ _Nullable)(CIBOISDKAdjustAttribution *))onAttributionChanged __attribute__((swift_name("doCopy(appToken:environment:logLevel:defaultTracker:externalDeviceId:isDeferredDeeplinkOpeningEnabled:onAttributionChanged:)")));
+- (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
+- (NSUInteger)hash __attribute__((swift_name("hash()")));
+- (NSString *)description __attribute__((swift_name("description()")));
+@property (readonly) NSString *appToken __attribute__((swift_name("appToken")));
+@property (readonly) NSString * _Nullable defaultTracker __attribute__((swift_name("defaultTracker")));
+@property (readonly) CIBOISDKAdjustEnvironment *environment __attribute__((swift_name("environment")));
+@property (readonly) NSString * _Nullable externalDeviceId __attribute__((swift_name("externalDeviceId")));
+@property (readonly) CIBOISDKBoolean * _Nullable isDeferredDeeplinkOpeningEnabled __attribute__((swift_name("isDeferredDeeplinkOpeningEnabled")));
+@property (readonly) CIBOISDKAdjustLogLevel * _Nullable logLevel __attribute__((swift_name("logLevel")));
+@property (readonly) void (^ _Nullable onAttributionChanged)(CIBOISDKAdjustAttribution *) __attribute__((swift_name("onAttributionChanged")));
+@end
+
+__attribute__((swift_name("KotlinComparable")))
+@protocol CIBOISDKKotlinComparable
+@required
+- (int32_t)compareToOther:(id _Nullable)other __attribute__((swift_name("compareTo(other:)")));
+@end
+
+__attribute__((swift_name("KotlinEnum")))
+@interface CIBOISDKKotlinEnum<E> : CIBOISDKBase <CIBOISDKKotlinComparable>
+- (instancetype)initWithName:(NSString *)name ordinal:(int32_t)ordinal __attribute__((swift_name("init(name:ordinal:)"))) __attribute__((objc_designated_initializer));
+@property (class, readonly, getter=companion) CIBOISDKKotlinEnumCompanion *companion __attribute__((swift_name("companion")));
+- (int32_t)compareToOther:(E)other __attribute__((swift_name("compareTo(other:)")));
+- (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
+- (NSUInteger)hash __attribute__((swift_name("hash()")));
+- (NSString *)description __attribute__((swift_name("description()")));
+@property (readonly) NSString *name __attribute__((swift_name("name")));
+@property (readonly) int32_t ordinal __attribute__((swift_name("ordinal")));
+@end
+
+__attribute__((objc_subclassing_restricted))
+__attribute__((swift_name("AdjustEnvironment")))
+@interface CIBOISDKAdjustEnvironment : CIBOISDKKotlinEnum<CIBOISDKAdjustEnvironment *>
++ (instancetype)alloc __attribute__((unavailable));
++ (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
+- (instancetype)initWithName:(NSString *)name ordinal:(int32_t)ordinal __attribute__((swift_name("init(name:ordinal:)"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
+@property (class, readonly) CIBOISDKAdjustEnvironment *sandbox __attribute__((swift_name("sandbox")));
+@property (class, readonly) CIBOISDKAdjustEnvironment *production __attribute__((swift_name("production")));
++ (CIBOISDKKotlinArray<CIBOISDKAdjustEnvironment *> *)values __attribute__((swift_name("values()")));
+@property (class, readonly) NSArray<CIBOISDKAdjustEnvironment *> *entries __attribute__((swift_name("entries")));
+@end
+
+__attribute__((objc_subclassing_restricted))
+__attribute__((swift_name("AdjustEvent")))
+@interface CIBOISDKAdjustEvent : CIBOISDKBase
+- (instancetype)initWithEventToken:(NSString *)eventToken revenue:(CIBOISDKDouble * _Nullable)revenue currency:(NSString * _Nullable)currency callbackParameters:(NSDictionary<NSString *, NSString *> *)callbackParameters partnerParameters:(NSDictionary<NSString *, NSString *> *)partnerParameters __attribute__((swift_name("init(eventToken:revenue:currency:callbackParameters:partnerParameters:)"))) __attribute__((objc_designated_initializer));
+- (CIBOISDKAdjustEvent *)doCopyEventToken:(NSString *)eventToken revenue:(CIBOISDKDouble * _Nullable)revenue currency:(NSString * _Nullable)currency callbackParameters:(NSDictionary<NSString *, NSString *> *)callbackParameters partnerParameters:(NSDictionary<NSString *, NSString *> *)partnerParameters __attribute__((swift_name("doCopy(eventToken:revenue:currency:callbackParameters:partnerParameters:)")));
+- (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
+- (NSUInteger)hash __attribute__((swift_name("hash()")));
+- (NSString *)description __attribute__((swift_name("description()")));
+@property (readonly) NSDictionary<NSString *, NSString *> *callbackParameters __attribute__((swift_name("callbackParameters")));
+@property (readonly) NSString * _Nullable currency __attribute__((swift_name("currency")));
+@property (readonly) NSString *eventToken __attribute__((swift_name("eventToken")));
+@property (readonly) NSDictionary<NSString *, NSString *> *partnerParameters __attribute__((swift_name("partnerParameters")));
+@property (readonly) CIBOISDKDouble * _Nullable revenue __attribute__((swift_name("revenue")));
+@end
+
+__attribute__((objc_subclassing_restricted))
+__attribute__((swift_name("AdjustLogLevel")))
+@interface CIBOISDKAdjustLogLevel : CIBOISDKKotlinEnum<CIBOISDKAdjustLogLevel *>
++ (instancetype)alloc __attribute__((unavailable));
++ (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
+- (instancetype)initWithName:(NSString *)name ordinal:(int32_t)ordinal __attribute__((swift_name("init(name:ordinal:)"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
+@property (class, readonly) CIBOISDKAdjustLogLevel *verbose __attribute__((swift_name("verbose")));
+@property (class, readonly) CIBOISDKAdjustLogLevel *debug __attribute__((swift_name("debug")));
+@property (class, readonly) CIBOISDKAdjustLogLevel *info __attribute__((swift_name("info")));
+@property (class, readonly) CIBOISDKAdjustLogLevel *warn __attribute__((swift_name("warn")));
+@property (class, readonly) CIBOISDKAdjustLogLevel *error __attribute__((swift_name("error")));
+@property (class, readonly) CIBOISDKAdjustLogLevel *assert __attribute__((swift_name("assert")));
+@property (class, readonly) CIBOISDKAdjustLogLevel *suppress __attribute__((swift_name("suppress")));
++ (CIBOISDKKotlinArray<CIBOISDKAdjustLogLevel *> *)values __attribute__((swift_name("values()")));
+@property (class, readonly) NSArray<CIBOISDKAdjustLogLevel *> *entries __attribute__((swift_name("entries")));
+@end
+
+__attribute__((objc_subclassing_restricted))
+__attribute__((swift_name("AdjustTracker")))
+@interface CIBOISDKAdjustTracker : CIBOISDKBase
++ (instancetype)alloc __attribute__((unavailable));
++ (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
++ (instancetype)adjustTracker __attribute__((swift_name("init()")));
+@property (class, readonly, getter=shared) CIBOISDKAdjustTracker *shared __attribute__((swift_name("shared")));
+- (void)addGlobalCallbackParameterKey:(NSString *)key value:(NSString *)value __attribute__((swift_name("addGlobalCallbackParameter(key:value:)")));
+- (void)addGlobalPartnerParameterKey:(NSString *)key value:(NSString *)value __attribute__((swift_name("addGlobalPartnerParameter(key:value:)")));
+- (void)gdprForgetMe __attribute__((swift_name("gdprForgetMe()")));
+- (NSString * _Nullable)getAdid __attribute__((swift_name("getAdid()")));
+- (CIBOISDKAdjustAttribution * _Nullable)getAttribution __attribute__((swift_name("getAttribution()")));
+- (NSString * _Nullable)getSdkVersion __attribute__((swift_name("getSdkVersion()")));
+- (void)initializeConfig:(CIBOISDKAdjustConfig *)config context:(id _Nullable)context __attribute__((swift_name("initialize(config:context:)")));
+- (BOOL)isEnabled __attribute__((swift_name("isEnabled()")));
+- (BOOL)isInitialized __attribute__((swift_name("isInitialized()")));
+- (void)processDeeplinkDeeplinkUrl:(NSString *)deeplinkUrl __attribute__((swift_name("processDeeplink(deeplinkUrl:)")));
+- (void)removeGlobalCallbackParameterKey:(NSString *)key __attribute__((swift_name("removeGlobalCallbackParameter(key:)")));
+- (void)removeGlobalPartnerParameterKey:(NSString *)key __attribute__((swift_name("removeGlobalPartnerParameter(key:)")));
+- (void)resetGlobalCallbackParameters __attribute__((swift_name("resetGlobalCallbackParameters()")));
+- (void)resetGlobalPartnerParameters __attribute__((swift_name("resetGlobalPartnerParameters()")));
+- (void)setEnabledEnabled:(BOOL)enabled __attribute__((swift_name("setEnabled(enabled:)")));
+- (void)setPushTokenToken:(NSString *)token __attribute__((swift_name("setPushToken(token:)")));
+- (void)trackEventEvent:(CIBOISDKAdjustEvent *)event __attribute__((swift_name("trackEvent(event:)")));
+- (void)trackEventEventToken:(NSString *)eventToken __attribute__((swift_name("trackEvent(eventToken:)")));
+@end
+
+__attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("CIBAdjustBridge")))
 @interface CIBOISDKCIBAdjustBridge : CIBOISDKBase
 + (instancetype)alloc __attribute__((unavailable));
@@ -480,8 +604,6 @@ __attribute__((swift_name("CIBAdjustBridge")))
 - (BOOL)isAdjustSdkAvailable __attribute__((swift_name("isAdjustSdkAvailable()")));
 - (BOOL)setPushTokenToken:(NSString *)token __attribute__((swift_name("setPushToken(token:)")));
 - (BOOL)trackEventEvent:(CIBOISDKCIBAdjustEvent *)event __attribute__((swift_name("trackEvent(event:)")));
-- (BOOL)trackSubsessionEnd __attribute__((swift_name("trackSubsessionEnd()")));
-- (BOOL)trackSubsessionStart __attribute__((swift_name("trackSubsessionStart()")));
 @end
 
 
@@ -576,8 +698,6 @@ __attribute__((swift_name("CIBAdjustTracker")))
 - (BOOL)trackEventEvent:(CIBOISDKCIBAdjustEvent *)event __attribute__((swift_name("trackEvent(event:)")));
 - (BOOL)trackEventEventToken:(NSString *)eventToken parameters:(NSDictionary<NSString *, NSString *> * _Nullable)parameters revenue:(CIBOISDKDouble * _Nullable)revenue currency:(NSString * _Nullable)currency __attribute__((swift_name("trackEvent(eventToken:parameters:revenue:currency:)")));
 - (BOOL)trackInstallationPushToken:(NSString * _Nullable)pushToken __attribute__((swift_name("trackInstallation(pushToken:)")));
-- (BOOL)trackSubsessionEnd __attribute__((swift_name("trackSubsessionEnd()")));
-- (BOOL)trackSubsessionStart __attribute__((swift_name("trackSubsessionStart()")));
 @property (readonly) BOOL isAvailable __attribute__((swift_name("isAvailable")));
 @end
 
@@ -592,8 +712,6 @@ __attribute__((swift_name("DefaultAdjustTracker")))
 - (BOOL)trackEventEvent:(CIBOISDKCIBAdjustEvent *)event __attribute__((swift_name("trackEvent(event:)")));
 - (BOOL)trackEventEventToken:(NSString *)eventToken parameters:(NSDictionary<NSString *, NSString *> * _Nullable)parameters revenue:(CIBOISDKDouble * _Nullable)revenue currency:(NSString * _Nullable)currency __attribute__((swift_name("trackEvent(eventToken:parameters:revenue:currency:)")));
 - (BOOL)trackInstallationPushToken:(NSString * _Nullable)pushToken __attribute__((swift_name("trackInstallation(pushToken:)")));
-- (BOOL)trackSubsessionEnd __attribute__((swift_name("trackSubsessionEnd()")));
-- (BOOL)trackSubsessionStart __attribute__((swift_name("trackSubsessionStart()")));
 @property (readonly) BOOL isAvailable __attribute__((swift_name("isAvailable")));
 @end
 
@@ -3264,6 +3382,27 @@ __attribute__((swift_name("KotlinCancellationException")))
 - (instancetype)initWithMessage:(NSString * _Nullable)message cause:(CIBOISDKKotlinThrowable * _Nullable)cause __attribute__((swift_name("init(message:cause:)"))) __attribute__((objc_designated_initializer));
 @end
 
+__attribute__((objc_subclassing_restricted))
+__attribute__((swift_name("KotlinEnumCompanion")))
+@interface CIBOISDKKotlinEnumCompanion : CIBOISDKBase
++ (instancetype)alloc __attribute__((unavailable));
++ (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
++ (instancetype)companion __attribute__((swift_name("init()")));
+@property (class, readonly, getter=shared) CIBOISDKKotlinEnumCompanion *shared __attribute__((swift_name("shared")));
+@end
+
+__attribute__((objc_subclassing_restricted))
+__attribute__((swift_name("KotlinArray")))
+@interface CIBOISDKKotlinArray<T> : CIBOISDKBase
++ (instancetype)arrayWithSize:(int32_t)size init:(T _Nullable (^)(CIBOISDKInt *))init __attribute__((swift_name("init(size:init:)")));
++ (instancetype)alloc __attribute__((unavailable));
++ (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
+- (T _Nullable)getIndex:(int32_t)index __attribute__((swift_name("get(index:)")));
+- (id<CIBOISDKKotlinIterator>)iterator __attribute__((swift_name("iterator()")));
+- (void)setIndex:(int32_t)index value:(T _Nullable)value __attribute__((swift_name("set(index:value:)")));
+@property (readonly) int32_t size __attribute__((swift_name("size")));
+@end
+
 __attribute__((swift_name("Kotlinx_serialization_coreEncoder")))
 @protocol CIBOISDKKotlinx_serialization_coreEncoder
 @required
@@ -3580,16 +3719,11 @@ __attribute__((swift_name("Ktor_client_coreHttpSendPipeline")))
 @property (readonly) BOOL developmentMode __attribute__((swift_name("developmentMode")));
 @end
 
-__attribute__((objc_subclassing_restricted))
-__attribute__((swift_name("KotlinArray")))
-@interface CIBOISDKKotlinArray<T> : CIBOISDKBase
-+ (instancetype)arrayWithSize:(int32_t)size init:(T _Nullable (^)(CIBOISDKInt *))init __attribute__((swift_name("init(size:init:)")));
-+ (instancetype)alloc __attribute__((unavailable));
-+ (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
-- (T _Nullable)getIndex:(int32_t)index __attribute__((swift_name("get(index:)")));
-- (id<CIBOISDKKotlinIterator>)iterator __attribute__((swift_name("iterator()")));
-- (void)setIndex:(int32_t)index value:(T _Nullable)value __attribute__((swift_name("set(index:value:)")));
-@property (readonly) int32_t size __attribute__((swift_name("size")));
+__attribute__((swift_name("KotlinIterator")))
+@protocol CIBOISDKKotlinIterator
+@required
+- (BOOL)hasNext __attribute__((swift_name("hasNext()")));
+- (id _Nullable)next __attribute__((swift_name("next()")));
 @end
 
 __attribute__((swift_name("Kotlinx_serialization_coreCompositeEncoder")))
@@ -4129,13 +4263,6 @@ __attribute__((swift_name("Ktor_client_coreHttpSendPipeline.Phases")))
 @property (readonly) CIBOISDKKtor_utilsPipelinePhase *State __attribute__((swift_name("State")));
 @end
 
-__attribute__((swift_name("KotlinIterator")))
-@protocol CIBOISDKKotlinIterator
-@required
-- (BOOL)hasNext __attribute__((swift_name("hasNext()")));
-- (id _Nullable)next __attribute__((swift_name("next()")));
-@end
-
 
 /**
  * @note annotations
@@ -4193,24 +4320,6 @@ __attribute__((swift_name("Kotlinx_serialization_jsonJsonElement.Companion")))
 + (instancetype)companion __attribute__((swift_name("init()")));
 @property (class, readonly, getter=shared) CIBOISDKKotlinx_serialization_jsonJsonElementCompanion *shared __attribute__((swift_name("shared")));
 - (id<CIBOISDKKotlinx_serialization_coreKSerializer>)serializer __attribute__((swift_name("serializer()")));
-@end
-
-__attribute__((swift_name("KotlinComparable")))
-@protocol CIBOISDKKotlinComparable
-@required
-- (int32_t)compareToOther:(id _Nullable)other __attribute__((swift_name("compareTo(other:)")));
-@end
-
-__attribute__((swift_name("KotlinEnum")))
-@interface CIBOISDKKotlinEnum<E> : CIBOISDKBase <CIBOISDKKotlinComparable>
-- (instancetype)initWithName:(NSString *)name ordinal:(int32_t)ordinal __attribute__((swift_name("init(name:ordinal:)"))) __attribute__((objc_designated_initializer));
-@property (class, readonly, getter=companion) CIBOISDKKotlinEnumCompanion *companion __attribute__((swift_name("companion")));
-- (int32_t)compareToOther:(E)other __attribute__((swift_name("compareTo(other:)")));
-- (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
-- (NSUInteger)hash __attribute__((swift_name("hash()")));
-- (NSString *)description __attribute__((swift_name("description()")));
-@property (readonly) NSString *name __attribute__((swift_name("name")));
-@property (readonly) int32_t ordinal __attribute__((swift_name("ordinal")));
 @end
 
 __attribute__((objc_subclassing_restricted))
@@ -4598,15 +4707,6 @@ __attribute__((swift_name("Ktor_client_coreHttpRequest")))
 @property (readonly) CIBOISDKKtor_httpOutgoingContent *content __attribute__((swift_name("content")));
 @property (readonly) CIBOISDKKtor_httpHttpMethod *method __attribute__((swift_name("method")));
 @property (readonly) CIBOISDKKtor_httpUrl *url __attribute__((swift_name("url")));
-@end
-
-__attribute__((objc_subclassing_restricted))
-__attribute__((swift_name("KotlinEnumCompanion")))
-@interface CIBOISDKKotlinEnumCompanion : CIBOISDKBase
-+ (instancetype)alloc __attribute__((unavailable));
-+ (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
-+ (instancetype)companion __attribute__((swift_name("init()")));
-@property (class, readonly, getter=shared) CIBOISDKKotlinEnumCompanion *shared __attribute__((swift_name("shared")));
 @end
 
 __attribute__((objc_subclassing_restricted))
