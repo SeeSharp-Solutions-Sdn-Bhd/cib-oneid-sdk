@@ -497,22 +497,20 @@ when (loginResult) {
 
 ---
 
-#### 3. Password Reset (`resetPassword` / `forgotPassword`)
+#### 3. Forgot Password (`forgotPassword`)
 
-Triggers a password reset email dispatched to the specified user account via `POST /api/client/auth/password/forgot` using client headers (`X-Client-Id`, `X-Client-Secret`, `X-App-Id`, `X-Tenant-Id`).
+Triggers a password reset email dispatched to the specified user account via `POST /api/client/auth/password/forgotpassword` using client headers (`X-Client-Id`, `X-Client-Secret`, `X-App-Id`, `X-Tenant-Id`).
 
 ```kotlin
-val resetResult = cibClient.resetPassword(email = "user@example.com")
-// or
 val forgotResult = cibClient.forgotPassword(email = "user@example.com")
 
-when (resetResult) {
-    is CIBResult.Success -> println("Success: ${resetResult.data.message}")
-    is CIBResult.Failure -> println("Error: ${resetResult.error.message}")
+when (forgotResult) {
+    is CIBResult.Success -> println("Success: ${forgotResult.data.message}")
+    is CIBResult.Failure -> println("Error: ${forgotResult.error.message}")
 }
 ```
 
-### Example Response (`ForgotPasswordResponse` / `ResetPasswordResponse`)
+### Example Response (`ForgotPasswordResponse`)
 ```json
 {
   "status": "success",
@@ -520,9 +518,33 @@ when (resetResult) {
 }
 ```
 
-**Response Properties**:
-- `status`: `"success"`
-- `message`: Confirmation message indicating that a password reset link has been sent if the account exists.
+---
+
+#### 4. Reset Password (`resetPassword`)
+
+Resets a user's password using the reset token received via email via `POST /api/client/auth/password/resetpassword`.
+
+```kotlin
+val resetResult = cibClient.resetPassword(
+    token = "reset_token_here",
+    email = "user@example.com",
+    newPassword = "NewPassword123!",
+    confirmPassword = "NewPassword123!"
+)
+
+when (resetResult) {
+    is CIBResult.Success -> println("Success: ${resetResult.data.message}")
+    is CIBResult.Failure -> println("Error: ${resetResult.error.message}")
+}
+```
+
+### Example Response (`ResetPasswordResponse`)
+```json
+{
+  "status": "success",
+  "message": "Password has been successfully reset."
+}
+```
 
 ---
 
