@@ -548,6 +548,37 @@ when (resetResult) {
 
 ---
 
+#### 5. Verify Email OTP (`verifyEmailOtp`)
+
+Verifies an OTP code sent via email via `POST /api/client/auth/password/verifyemailotp`.
+
+```kotlin
+val otpResult = cibClient.verifyEmailOtp(
+    token = "123456",
+    email = "user@example.com"
+)
+
+when (otpResult) {
+    is CIBResult.Success -> {
+        println("Status: ${otpResult.data.status}") // "success"
+        println("Valid: ${otpResult.data.valid}")   // true
+        println("Message: ${otpResult.data.message}")// "OTP is valid"
+    }
+    is CIBResult.Failure -> println("Error: ${otpResult.error.message}")
+}
+```
+
+### Example Response (`VerifyEmailOtpResponse`)
+```json
+{
+  "status": "success",
+  "valid": true,
+  "message": "OTP is valid"
+}
+```
+
+---
+
 ### C. Phone Number OTP
 
 #### 1. Request Registration OTP (`requestRegisterPhoneOtp`)
