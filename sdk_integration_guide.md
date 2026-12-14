@@ -548,7 +548,34 @@ when (resetResult) {
 
 ---
 
-#### 5. Verify Email OTP (`verifyEmailOtp`)
+#### 5. Change Password (`changePassword`)
+
+Changes a user's password via `POST /api/client/auth/password/changepassword`.
+
+```kotlin
+val changeResult = cibClient.changePassword(
+    currentPassword = "OldPassword123!",
+    newPassword = "NewPassword123!",
+    confirmPassword = "NewPassword123!"
+)
+
+when (changeResult) {
+    is CIBResult.Success -> println("Success: ${changeResult.data.message}")
+    is CIBResult.Failure -> println("Error: ${changeResult.error.message}")
+}
+```
+
+### Example Response (`ChangePasswordResponse`)
+```json
+{
+  "status": "success",
+  "message": "Password changed successfully. Please log in with your new password."
+}
+```
+
+---
+
+#### 6. Verify Email OTP (`verifyEmailOtp`)
 
 Verifies an OTP code sent via email via `POST /api/client/auth/password/verifyemailotp`.
 
