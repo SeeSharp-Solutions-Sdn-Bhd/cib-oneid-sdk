@@ -3422,6 +3422,7 @@ __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("CIBHttpClient")))
 @interface CIBOISDKCIBHttpClient : CIBOISDKBase
 - (instancetype)initWithConfig:(CIBOISDKCIBOneIdConfig *)config tokenStore:(id<CIBOISDKTokenStore>)tokenStore customHttpClient:(CIBOISDKKtor_client_coreHttpClient * _Nullable)customHttpClient __attribute__((swift_name("init(config:tokenStore:customHttpClient:)"))) __attribute__((objc_designated_initializer));
+- (CIBOISDKCIBError *)parseErrorErrorText:(NSString *)errorText statusCode:(int32_t)statusCode __attribute__((swift_name("parseError(errorText:statusCode:)")));
 
 /**
  * @note This method converts instances of CancellationException to errors.
@@ -3483,6 +3484,12 @@ __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("TokenCoordinator")))
 @interface CIBOISDKTokenCoordinator : CIBOISDKBase
 - (instancetype)initWithConfig:(CIBOISDKCIBOneIdConfig *)config tokenStore:(id<CIBOISDKTokenStore>)tokenStore json:(CIBOISDKKotlinx_serialization_jsonJson *)json __attribute__((swift_name("init(config:tokenStore:json:)"))) __attribute__((objc_designated_initializer));
+
+/**
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
+*/
+- (void)forceRefreshTokenRawClient:(CIBOISDKKtor_client_coreHttpClient *)rawClient completionHandler:(void (^)(CIBOISDKCIBResult<NSString *> * _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("forceRefreshToken(rawClient:completionHandler:)")));
 
 /**
  * @note This method converts instances of CancellationException to errors.
