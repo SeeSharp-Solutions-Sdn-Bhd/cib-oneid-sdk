@@ -708,6 +708,14 @@ val verifyLoginResult = cibClient.verifyLoginPhoneOtp(
 
 ## 5. Session & Account Management
 
+### Token Lifecycle & Persistence Rules
+- **Automatic Token Storage**: Whenever the SDK generates or receives a new `accessToken` (via email/social login, phone OTP verification, token refresh, or account restoration), the SDK automatically persists and retains the latest access token in `TokenStore`.
+- **Enforced Internal Authentication**: For all SDK functions requiring authentication (`changePassword`, `logout`, `deleteAccount`, `restoreAccount`), the SDK automatically uses the `accessToken` managed internally, ignoring any access token passed by the host application.
+- **Token Invalidation on Logout**: Calling `logout()` automatically purges and invalidates the access token and refresh token in the SDK's `TokenStore`.
+- **Token Refresh Behavior**: Calling `refreshToken()` replaces the stored access token and refresh token upon success. If `refreshToken()` fails for any reason (e.g. invalid/expired token, network failure, or breach detection), the SDK automatically invalidates and clears the stored tokens from `TokenStore`.
+
+---
+
 ### A. Fetch Valid Access Token (`getValidAccessToken`)
 
 Retrieves the active JWT access token from `TokenStore`. If expired or near expiration, it performs an automatic silent refresh:
